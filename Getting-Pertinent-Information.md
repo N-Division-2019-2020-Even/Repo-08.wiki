@@ -18,14 +18,7 @@ The decorative arts or crafts whose object is the design and manufacture of obje
 
 •	Freeform Snowflake.
 
-## 1.FREEFORM SNOWFLAKE
-### BUILD
-Start designing a jig that could 3D print and use to bend the hexagon shape with. The first version was quite small and hard to solder onto without the other joints melting and falling apart. This is also where one can get realized the importance of using flux to get clean and strong joints. 
-
-Next cut all of the rods to length and began soldering everything together. The LEDs that branch of from the same point were initially a problem because one LED would move out of place or fall of when soldering the other. I realized that the other leads of the LED would eventually be connected together so I first soldered those leads together which held the other ones in the same position making it a breeze to solder both LEDs on at the same time.
-
-After all of the LEDs were soldered to the main frame, I soldered all of the power rods to each group of LEDs that can be controlled individually. I made sure that each connection was bent in a way that once the sculpture was soldered to a protoboard, the snowflake would be displayed at a 45 degree angle. All of these connections were soldered to a protoboard that was used to make connecting each of the LEDs to the Nano easier and stronger. Next I designed and 3D printed the base of the sculpture after testing it and ensuring everything worked.
-## 2.WORLD CLOCK
+## 1.WORLD CLOCK
 ### BUILD
 The first thing to do is to create a layout with all the letters and have it laser-cut of the right size to fit inside the picture frame and with every letter at the same distance between each others as the LEDs in the strip are.
 
@@ -41,6 +34,8 @@ We can now put the layout into the picture frame, so that the letters are correc
 
 We build the app and run it on the Android Things board, after setting the right parameter for the WiFi network. Given an active Interned connection, Android will automatically set the current time and it will start displaying it turning on the right letters forming the time sentence.
 ![](https://hackster.imgix.net/uploads/attachments/369643/img_20171009_125629_qpzUZCMYEc.jpg?auto=compress%2Cformat&w=900&h=675&fit=min)
+
+
 
 
 
