@@ -10,8 +10,8 @@ The decorative arts or crafts whose object is the design and manufacture of obje
   Let's introduce this smart little robot. His name is "One" because he combines a lot of technical topics in one single 
   system. This kind of robot is called delta and it belongs to the family of parallel robots.
 
-  ![](https://hackster.imgix.net/uploads/attachments/1061733/_GsvSqMUTGG.blob?auto=compress%20Cformat&w=500&h=300&fit=min) 
- ![](https://hackster.imgix.net/uploads/attachments/1064480/delta_robot_one_(2)_7FnzCXF5gC.PNG?auto=compress%20Cformat&w=500&h=300&fit=max)
+  ![](https://hackster.imgix.net/uploads/attachments/1061733/_GsvSqMUTGG.blob?auto=compress%20Cformat&w=300&h=200&fit=max)
+     ![](https://hackster.imgix.net/uploads/attachments/1064480/delta_robot_one_(2)_7FnzCXF5gC.PNG?auto=compress%20Cformat&w=300&h=600&fit=max)
 ### Why there is a need of a delta robot one?
 
 * Delta robots are mainly used in applications where the robot is picking products in groups and placing them in a container or in an assembly pattern
@@ -44,6 +44,6 @@ Delta-Robot One is designed as a Kit. The layer system of the body and a clickab
 |5.|**Display and USB MODE switch**|   |  ![](https://github.com/deltarobotone/image_database/raw/master/circuit_board_schematics/circuit_board_schematics%20(8).png) |
 |6.|**Interface for actors and sensors**|   |![](https://github.com/deltarobotone/image_database/raw/master/circuit_board_schematics/circuit_board_schematics%20(12).png)|
 |7.|Bluetooth-Module|   |![](https://raw.githubusercontent.com/deltarobotone/image_database/master/circuit_board_schematics/circuit_board_schematics%20(11).png)|
-|8.||Servolink   |  ![](https://raw.githubusercontent.com/deltarobotone/image_database/master/mechanic_parts/mechanic_parts%20(10).PNG) |
-|9.| Effector|   | ![](https://raw.githubusercontent.com/deltarobotone/image_database/master/mechanic_parts/mechanic_parts%20(9).PNG)  |
-|10.| Pillar   |   |![](https://raw.githubusercontent.com/deltarobotone/image_database/master/mechanic_parts/mechanic_parts%20(14).PNG)   |
+|8.|**Servolink**|   |  ![](https://raw.githubusercontent.com/deltarobotone/image_database/master/mechanic_parts/mechanic_parts%20(10).PNG) |
+|9.| **Effector**|   | ![](https://raw.githubusercontent.com/deltarobotone/image_database/master/mechanic_parts/mechanic_parts%20(9).PNG)  |
+|10.|** Pillar**|   |![](https://raw.githubusercontent.com/deltarobotone/image_database/master/mechanic_parts/mechanic_parts%20(14).PNG)   |
