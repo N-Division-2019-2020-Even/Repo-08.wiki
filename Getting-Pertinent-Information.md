@@ -2,7 +2,6 @@
 ## INTRODUCTION
 The decorative arts or crafts whose object is the design and manufacture of objects that are both beautiful and functional. It includes interior design, but not usually architecture. 
 
-## SOME OF THE DECOR ITEMS-
 ## DELTA-ROBOT ONE
 ###  What is a Delta Robot One?
 
@@ -25,3 +24,26 @@ The decorative arts or crafts whose object is the design and manufacture of obje
 [Working of Delta Robot](https://www.youtube.com/watch?v=NdPv1pEZnJw)
 
 [Mechanics Assembly](https://www.youtube.com/watch?v=hkPoAHTrr7U)
+###  Arduino Library
+The arduino based system helps you to do the first steps easily. It is quite easy to start, so everyone is invited to have some time with this smart robot. If you would like to go more into detail you can do this without any problem because the software is open source.A full system demo (found in examples) is integrated. If you start the robot at the first time use this example to check out how Delta-Robot One works. It provides a lot of functions and you can use the robot like a stand alone system and check out the mobile and dektop application first.
+
+![](https://hackster.imgix.net/uploads/attachments/1064478/circuit_board_assembly_(33)_3RQBNvv2x8.PNG?auto=compress%20Cformat&w=500&h=300&fit=max)
+
+### Robot assembly
+Delta-Robot One is designed as a Kit. The layer system of the body and a clickable mechanical solution make the assembly fast and easy. A structured circuit board makes the soldering more comfortable. Choose the colour of some parts to give the robot an individual look. All in all building the robot provides you with a short practical, educational and interesting experience. Now it‘s time to build your own One!
+![](https://raw.githubusercontent.com/deltarobotone/image_database/master/delta_robot_one/delta_robot_one%20(15).jpg)
+[Robot Assembly](https://www.youtube.com/watch?v=3GcX2WYTDjQ)
+
+### Components Involved 
+|S.NO|COMPONENTS USED|MECHANISM OR PRINCIPLE IDENTIFIED|LINKS AND PICTURES|
+|-----|-----|-----|-----|
+|1.|**Electrical:Arduino Pinout**|   Arduino boards are able to read inputs - light on a sensor, a finger on a button, or a Twitter message - and turn it into an output - activating a motor, turning on an LED, publishing something online. | ![](https://www.arduino.cc/en/uploads/Main/ArduinoUnoSMDFront.jpg)|
+|2.|**Servomotors**| Basically a servo motor is a closed-loop servomechanism that uses position feedback to control its motion and final position.  |![](https://github.com/deltarobotone/image_database/raw/master/circuit_board_schematics/circuit_board_schematics%20(2).png)  |
+|3|**Lights**|   | ![](https://github.com/deltarobotone/image_database/raw/master/circuit_board_schematics/circuit_board_schematics%20(4).png) |
+|4.|**Buttons and rotary encoder**|   | ![](https://github.com/deltarobotone/image_database/raw/master/circuit_board_schematics/circuit_board_schematics%20(6).png)  |
+|5.|**Display and USB MODE switch**|   |  ![](https://github.com/deltarobotone/image_database/raw/master/circuit_board_schematics/circuit_board_schematics%20(8).png) |
+|6.|**Interface for actors and sensors**|   |![](https://github.com/deltarobotone/image_database/raw/master/circuit_board_schematics/circuit_board_schematics%20(12).png)|
+|7.|Bluetooth-Module|   |![](https://raw.githubusercontent.com/deltarobotone/image_database/master/circuit_board_schematics/circuit_board_schematics%20(11).png)|
+|8.||   |   |
+|9.|    |   |   |
+|10.|     |   |   |
