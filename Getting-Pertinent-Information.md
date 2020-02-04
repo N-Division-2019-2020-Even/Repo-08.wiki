@@ -1,6 +1,7 @@
 # NEED STATEMENT- DECORATIVES
 ## INTRODUCTION
-The decorative arts or crafts whose object is the design and manufacture of objects that are both beautiful and functional. It includes interior design, but not usually architecture. 
+The decorative arts or crafts whose object is the design and manufacture of objects that are both beautiful and functional. 
+It includes interior design, but not usually architecture. 
 
 ## DELTA-ROBOT ONE
 ###  What is a Delta Robot One?
