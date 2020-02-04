@@ -44,6 +44,6 @@ Delta-Robot One is designed as a Kit. The layer system of the body and a clickab
 |5.|**Display and USB MODE switch**|   |  ![](https://github.com/deltarobotone/image_database/raw/master/circuit_board_schematics/circuit_board_schematics%20(8).png) |
 |6.|**Interface for actors and sensors**|   |![](https://github.com/deltarobotone/image_database/raw/master/circuit_board_schematics/circuit_board_schematics%20(12).png)|
 |7.|Bluetooth-Module|   |![](https://raw.githubusercontent.com/deltarobotone/image_database/master/circuit_board_schematics/circuit_board_schematics%20(11).png)|
-|8.||   |   |
-|9.|    |   |   |
-|10.|     |   |   |
+|8.||Servolink   |  ![](https://raw.githubusercontent.com/deltarobotone/image_database/master/mechanic_parts/mechanic_parts%20(10).PNG) |
+|9.| Effector|   | ![](https://raw.githubusercontent.com/deltarobotone/image_database/master/mechanic_parts/mechanic_parts%20(9).PNG)  |
+|10.| Pillar   |   |![](https://raw.githubusercontent.com/deltarobotone/image_database/master/mechanic_parts/mechanic_parts%20(14).PNG)   |
