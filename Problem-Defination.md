@@ -12,4 +12,5 @@
 
 |Sl.No|Questions|Answers|Objectives|Functions|Constraints|
 |----|---|----|---|---|----|
-|1. |
+|1. |Should the machine be portable?|Yes |*|-|-|
+|2. |
