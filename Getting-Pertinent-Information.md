@@ -1,4 +1,5 @@
 # DECORATIVES
+
 ## INTRODUCTION
 The decorative arts or crafts whose object is the design and manufacture of objects that are both beautiful and functional. It includes interior design, but not usually architecture. The decorative arts are often categorized in distinction to the "fine arts", namely painting, drawing, photography, and large-scale sculpture, which generally produce objects solely for their aesthetic quality and capacity to stimulate the intellect.
 ## DECOR ITEMS :
@@ -34,8 +35,3 @@ We can now put the layout into the picture frame, so that the letters are correc
 
 We build the app and run it on the Android Things board, after setting the right parameter for the WiFi network. Given an active Interned connection, Android will automatically set the current time and it will start displaying it turning on the right letters forming the time sentence.
 ![](https://hackster.imgix.net/uploads/attachments/369643/img_20171009_125629_qpzUZCMYEc.jpg?auto=compress%2Cformat&w=900&h=675&fit=min)
-
-
-
-
-
