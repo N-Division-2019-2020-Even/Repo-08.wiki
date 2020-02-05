@@ -36,7 +36,7 @@ Delta-Robot One is designed as a Kit. The layer system of the body and a clickab
 [Robot Assembly](https://www.youtube.com/watch?v=3GcX2WYTDjQ)
 
 ### Components Involved 
-|S.NO|COMPONENTS USED|MECHANISM OR PRINCIPLE IDENTIFIED|LINKS AND PICTURES|
+|S.NO|COMPONENTS USED|MECHANISM OR PRINCIPLE IDENTIFIED|PICTURES|
 |-----|-----|-----|-----|
 |1.|**Electrical:Arduino Pinout**|   Arduino boards are able to read inputs - light on a sensor, a finger on a button, or a Twitter message - and turn it into an output - activating a motor, turning on an LED, publishing something online. | ![](https://www.arduino.cc/en/uploads/Main/ArduinoUnoSMDFront.jpg)|
 |2.|**Servomotors**| Basically a servo motor is a closed-loop servomechanism that uses position feedback to control its motion and final position.  |![](https://github.com/deltarobotone/image_database/raw/master/circuit_board_schematics/circuit_board_schematics%20(2).png)  |
