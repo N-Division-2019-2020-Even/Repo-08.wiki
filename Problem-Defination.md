@@ -16,9 +16,18 @@
 |2. |What must be the size of the machine?|600mmx600mm |-|-|*|
 |3. |How much money can you afford to pay for this machine? |It should not exceed Rs.2000|-|-|*|
 |4 |How the decorative can be used ?|It is used as clock|*|-|-|
-|5. |What does the decorative show every 1 hour ?|It shows a rainbow effects|-|*|-|
+|5. |Does it show rainbow effects ?|It shows a rainbow effects|-|*|-|
 |6. |What does the decorative has toggle between clock and rainbow effects?|It has a touch button|-|*|-|
 |7. |When does the decorative  switches to night mode ?|It switches to night mode according to the requirment|-|*|-|
-|8. |How can it be programmed?|By bluetooth|-|*|-|
+|8. |How can it be programmed ?|By bluetooth|-|*|-|
 |9.|Can it be used as a mirror?|Yes it has IR sensor which switches off the LEDs,so that it can be used as a mirror|*|-|-|
 |10.|Does it plays music?|Yes|-|*|-|
+
+## Objectives
+
+It is an indoor decorative product which is portable. The decorative product shows time. It has mirror attached to it with sensors. These sensors turns off the clock to form a mirror.
+
+## Functions
+
+The Infinity Mirror clock is featured with the rainbow effect. The product has a toggle button which switches it from clock to decorative item. It has been programmed with bluetooh speaker which produces music if required. 
+
