@@ -51,4 +51,4 @@
 |- Score| | 10|12|0|14|
 |Total | |24|-3|0|12|
 
-The Best Concept selected is ### Infinity Mirror Clock
+The Best Concept selected is Infinity Mirror Clock
