@@ -41,7 +41,7 @@
 ## Constraints
 * The size of the decorative should be 300mmx300mm.
 * The cost of the decorative should not exceed Rs 2000.
-* The duration take to complete the project should not exceed 2 months.
+* The duration taken to complete the project should not exceed 2 months.
 
 ## Problem Definition
 
