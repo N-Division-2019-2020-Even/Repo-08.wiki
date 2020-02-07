@@ -2,11 +2,11 @@
 
 ## FUNCTION TREE
 
-![](https://github.com/N-Division-2019-2020-Even/Repo-08/blob/master/Screenshot_20200207_170046.jpg?raw=true)
+
 
 ## FUNCTION CLUSTER
 
-![](https://github.com/N-Division-2019-2020-Even/Repo-08/blob/master/FUNCTION%20CLUSTERS.jpg?raw=true)
+![](https://github.com/N-Division-2019-2020-Even/Repo-08/blob/master/new.jpg?raw=true)
 
 ## LISTING THE FUNCTIONS 
 
