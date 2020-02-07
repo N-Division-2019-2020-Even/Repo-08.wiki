@@ -18,4 +18,4 @@
 |Generating Light Patters | Rainbow Effect | Random Blinking |
 |Playing Music |Speaker via Bluetooth | Speaker via USB |
 |Converts to Mirror | Proximity Sensor|
-|Display of Time | Digitally | Alphabetically | Light Patterns | Analog |
+|Display of Time | Digitally | Alphabetically | Light Patterns | Analog   |
