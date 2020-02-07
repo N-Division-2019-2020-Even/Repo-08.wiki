@@ -57,11 +57,11 @@ The Best Concept selected is INFINITY MIRROR CLOCK
 
 |Design Idea No. | Objective  | Score Given | Justification |
 |--------|-----|-----|----|
-| 1. | Portable | -6 |  |
-|    | Use of Decoratives | 16 | |
-|  | Indoor Usable | 0 |  |
-|   | Cost | -4 | |
-| | Durable | 18 |  |
+| 1. | Portable | -6 | Due to sensitive products protability is difficult. |
+|    | Use of Decoratives | 16 | It has an unique design as compared to datum. |
+|  | Indoor Usable | 0 | It is only an indoor usable product. |
+|   | Cost | -4 | Because of several functions included in product, cost is high.  |
+| | Durable | 18 | It is more durabe as compared to datum. |
 | 2. | Portable | 0 |  |
 |    | Use of Decoratives | -8 | |
 |  | Indoor Usable | 0 |  |
