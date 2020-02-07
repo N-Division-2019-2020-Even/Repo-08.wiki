@@ -1,13 +1,5 @@
 # 04. CONCEPTUAL DESIGN
 
-## FUNCTION TREE
-
-![](https://github.com/N-Division-2019-2020-Even/Repo-08/blob/master/new2.jpg?raw=true)
-
-## FUNCTION CLUSTER
-
-![](https://github.com/N-Division-2019-2020-Even/Repo-08/blob/master/new.jpg?raw=true)
-
 ## LISTING THE FUNCTIONS 
 
 |**SL.NO**|**FUNCTIONS**|
@@ -17,6 +9,25 @@
 |3.|The Decorative plays music. |
 |4.|The Decorative converts itself into a mirror using sensors. |
 |5.|The Decorative indicates time. |
+
+## FUNCTION TREE
+
+![](https://github.com/N-Division-2019-2020-Even/Repo-08/blob/master/new2.jpg?raw=true)
+## FUNCTION CLUSTER
+![](https://github.com/N-Division-2019-2020-Even/Repo-08/blob/master/new.jpg?raw=true)
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## MORPHOLOGICAL CHART
 
@@ -51,7 +62,7 @@
 |- Score| | 10|12|0|14|
 |Total | |24|-3|0|12|
 
-**The Best Concept selected is INFINITY MIRROR CLOCK**
+**The Best Concept selected is INFINITY MIRROR CLOCK (Design Idea 1 )**
 
 ## JUSTIFICATION
 
