@@ -33,6 +33,7 @@
 ## Functions
 
 * The decorative product shows the rainbow effect.
-* It has a toggle button which switches clock to mirror.
+* It has a toggle button which switches clock to mirror using IR sensors.
 * The decorative shows night mode according to the requirment.
-* The decorative can be programmed by bluetooh
+* The decorative can play music.
+* The decorative displays time.
