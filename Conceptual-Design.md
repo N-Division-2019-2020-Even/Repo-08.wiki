@@ -10,7 +10,7 @@
 
 ## LISTING THE FUNCTIONS 
 
-|Sl.no|Functions|
+|**SL.NO**|**FUNCTIONS**|
 |--|---|
 |1.|The machine senses the surrounding temperature. |
 |2.|Generate light patters for attracting. |
@@ -22,11 +22,11 @@
 
 |FUNCTIONS | MEAN 1 | MEAN 2 | MEAN 3| MEAN 4|
 |----|----|----|----|------|
-|Temperature Sensor| DTH11 |TMP36|
-|Generating Light Patters | Rainbow Effect | Random Blinking |
-|Playing Music |Speaker via Bluetooth | Speaker via USB |
-|Converts to Mirror | Proximity Sensor|
-|Display of Time | Digitally | Alphabetically | Light Patterns | Analog   |
+|**Temperature Sensor**| DTH11 |TMP36|
+|**Generating Light Patters** | Rainbow Effect | Random Blinking |
+|**Playing Music** |Speaker via Bluetooth | Speaker via USB |
+|**Converts to Mirror** | Proximity Sensor|
+|**Display of Time** | Digitally | Alphabetically | Light Patterns | Analog   |
 
 ## Weightage for the stated objectives
 
@@ -51,7 +51,7 @@
 |- Score| | 10|12|0|14|
 |Total | |24|-3|0|12|
 
-The Best Concept selected is INFINITY MIRROR CLOCK
+**The Best Concept selected is INFINITY MIRROR CLOCK**
 
 ## JUSTIFICATION
 
