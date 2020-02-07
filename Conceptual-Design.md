@@ -27,3 +27,28 @@
 |Playing Music |Speaker via Bluetooth | Speaker via USB |
 |Converts to Mirror | Proximity Sensor|
 |Display of Time | Digitally | Alphabetically | Light Patterns | Analog   |
+
+## Weightage for the stated objectives
+
+|Objectives|Weightage|
+|---|--|
+|Portable | 6 |
+|Use of decoratives | 8 |
+|Indoor Usable | 5|
+|Cost | 4 |
+|Durable | 9 |
+
+## PUGH CHART
+
+|Objectives | Weightage | Design Idea 1 | Design Idea 2 | Design Idea 3 | Design Idea 4 |
+|----|----|---|----|----|----|
+| Portable |6|-|0|Datum|-|
+|Use of decoratives | 8 |++|-|Datum|+|
+|Indoor Usable | 5|0|0|Datum|0|
+|Cost | 4 |-|-|Datum|-|
+|Durable | 9 |++|+|Datum|++|
+|+ Score| | 34|9|0|26|
+|- Score| | 10|12|0|14|
+|Total | |24|-3|0|12|
+
+The Best Concept selected is ### Infinity Mirror Clock
