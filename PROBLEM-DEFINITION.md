@@ -41,4 +41,4 @@
 ## Constraints
 * The size of the decorative should be 300mm x 300mm.
 * The cost of the decorative should not exceed 2000.
-*  
+* The duration take to complete the project should not exceed 2 months.
