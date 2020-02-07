@@ -58,22 +58,22 @@ The Best Concept selected is INFINITY MIRROR CLOCK
 |Design Idea No. | Objective  | Score Given | Justification |
 |--------|-----|-----|----|
 | 1. | Portable | -6 | Due to sensitive products portability is difficult. |
-|    | Use of Decorative | 16 | It has an unique design as compared to datum. |
-|  | Indoor Usable | 0 | It is only an indoor usable product. |
+|    | Use of Decorative |  16 | It has an unique design as compared to datum. |
+|  | Indoor Usable |  0 | It is only an indoor usable product. |
 |   | Cost | -4 | Because of several functions included in product, cost is high.  |
-| | Durable | 18 | It is durable for a long period of time. |
-| 2. | Portable | 0 | The size and products are same as datum, portability is same.  |
+| | Durable |  18 | It is durable for a long period of time. |
+| 2. | Portable |  0 | The size and products are same as datum, portability is same.  |
 |    | Use of Decorative | -8 | Because it is less attractive. |
-|  | Indoor Usable | 0 | It is only an indoor usable product.   |
+|  | Indoor Usable |  0 | It is only an indoor usable product.   |
 |   | Cost | -4 | There are no expensive particulars used. |
-| | Durable | 9 | It is durable as compared to datum. |
+| | Durable |  9 | It is durable as compared to datum. |
 | 3. | Portable | Datum | It can be easily portable. |
 |    | Use of Decorative | Datum | It has digital display of time and it attracts as decorative. |
 |  | Indoor Usable | Datum | It is an indoor usable product. |
 |   | Cost | Datum | Due to digital display cost is low. |
 | | Durable | Datum | It is durable for a long time |
 | 4. | Portable | -4 | Due to sensitive products portability is difficult.  |
-|    | Use of Decoratives | 8 | Because of its unique design compared to datum. |
-|  | Indoor Usable | 0 | It is an indoor usable product. |
+|    | Use of Decoratives |  8 | Because of its unique design compared to datum. |
+|  | Indoor Usable |  0 | It is an indoor usable product. |
 |   | Cost | -8 | Due to its differnt shape and uniquenesscost is high. |
-| | Durable | 18 | It is durable for a long period of time.  |
+| | Durable |  18 | It is durable for a long period of time.  |
