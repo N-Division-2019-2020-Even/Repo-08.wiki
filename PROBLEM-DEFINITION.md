@@ -13,15 +13,16 @@
 |Sl.No|Questions|Answers|Objectives|Functions|Constraints|
 |----|---|----|---|---|----|
 |1. |Should the machine be portable? |Yes |*|-|-|
-|2. |What must be the size of the product ?|300mmx300mm |-|-|*|
+|2. |What must be the size of the product ?|300mmx300mm|-|-|*|
 |3. |How much money can you afford to pay for this machine? |It should not exceed Rs.2000|-|-|*|
 |4 |How the decorative can be used ?|It is used as clock|*|-|-|
-|5. |Does it show rainbow effects ?|It shows a rainbow effects|-|*|-|
-|6. |What does the decorative has toggle between clock and rainbow effects?|It has a touch button|-|*|-|
-|7. |When does the decorative  switches to night mode ?|It switches to night mode according to the requirment|-|*|-|
-|8. |Does the decorative senses the temperature ?|It senses the temparture. |
+|5. |Does it show rainbow effects ?|Yes, It shows a rainbow effects|-|*|-|
+|6. |How does the decorative switches between clock and effects ?|It has a toggle button|-|*|-|
+|7. |When does the decorative  switches to night mode ?|It switches to night mode according to the requirement|-|*|-|
+|8. |Does the decorative senses the temperature ?|It senses the temprature|-|*|-|
 |9.|Can it be used as a mirror?|Yes it has IR sensor which switches off the LEDs,so that it can be used as a mirror|*|-|-|
 |10.|Does it plays music ? |Yes,it plays music |-|*|-|
+|11.|Is it durable ? |It is durable for long time|*|-|-|
 
 ## Objectives
 
