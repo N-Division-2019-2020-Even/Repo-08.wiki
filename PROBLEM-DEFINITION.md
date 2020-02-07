@@ -34,11 +34,15 @@
 
 * The decorative product shows the rainbow effect.
 * It has a toggle button which switches clock to mirror using IR sensors.
-* The decorative shows night mode according to the requirment.
+* The decorative shows night mode according to the requirement.
 * The decorative can play music.
 * The decorative displays time.
 
 ## Constraints
-* The size of the decorative should be 300mm x 300mm.
-* The cost of the decorative should not exceed 2000.
+* The size of the decorative should be 300mmx300mm.
+* The cost of the decorative should not exceed Rs 2000.
 * The duration take to complete the project should not exceed 2 months.
+
+## Problem Definition
+
+It is an indoor decorative product which is portable. It displays time and it has a mirror attached with sensors. The clock converts itself into mirror with the help of sensors. It is durable for a long time. The size of the design is around 300mmx300mm. The cost of the design will be less than Rs 2000. The product has a special feature of displaying rainbow effect. This is turned on by help of toggle button. The night mode is enabled according to the requirement. It can play music through bluetooth connection. The design attracts by all of these functions.
