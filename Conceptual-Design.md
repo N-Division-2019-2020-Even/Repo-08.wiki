@@ -62,7 +62,7 @@ The Best Concept selected is INFINITY MIRROR CLOCK
 |  | Indoor Usable |  0 | It is only an indoor usable product. |
 |   | Cost | -4 | Because of several functions included in product, cost is high.  |
 | | Durable |  18 | It is durable for a long period of time. |
-| 2. | Portable |  0 | The size and products are same as datum, portability is same.  |
+| 2. | Portable |  0 | The size and products are same as datum, it can be portable easily.  |
 |    | Use of Decorative | -8 | Because it is less attractive. |
 |  | Indoor Usable |  0 | It is only an indoor usable product.   |
 |   | Cost | -4 | There are no expensive particulars used. |
