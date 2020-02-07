@@ -28,7 +28,7 @@
 * It is an indoor decorative product which is portable.
 * The decorative product shows time. 
 * It has mirror attached to it with sensors.
-* These sensors turns off the clock to form a mirror.
+* The decorative product should be durable for long time. 
 
 ## Functions
 
