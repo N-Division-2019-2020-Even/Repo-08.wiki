@@ -13,7 +13,7 @@
 |Sl.No|Questions|Answers|Objectives|Functions|Constraints|
 |----|---|----|---|---|----|
 |1. |Should the machine be portable? |Yes |*|-|-|
-|2. |What must be the size of the machine?|600mmx600mm |-|-|*|
+|2. |What must be the size of the product ?|300mmx300mm |-|-|*|
 |3. |How much money can you afford to pay for this machine? |It should not exceed Rs.2000|-|-|*|
 |4 |How the decorative can be used ?|It is used as clock|*|-|-|
 |5. |Does it show rainbow effects ?|It shows a rainbow effects|-|*|-|
@@ -37,3 +37,8 @@
 * The decorative shows night mode according to the requirment.
 * The decorative can play music.
 * The decorative displays time.
+
+## Constraints
+* The size of the decorative should be 300mm x 300mm.
+* The cost of the decorative should not exceed 2000.
+*  
