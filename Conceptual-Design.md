@@ -13,7 +13,7 @@
 ## MORPHOLOGICAL CHART
 
 |FUNCTIONS | MEAN 1 | MEAN 2 | MEAN 3| MEAN 4|
-|----|----|----|----|----|
+|----|----|----|----|------|
 |Temperature Sensor| DTH11 |TMP36|
 |Generating Light Patters | Rainbow Effect | Random Blinking |
 |Playing Music |Speaker via Bluetooth | Speaker via USB |
