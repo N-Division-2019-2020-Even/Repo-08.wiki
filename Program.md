@@ -9,12 +9,13 @@ int ledping=4;
 int ledpinb=6;
 int inputValue=0;
 int outputValue=0;
-void  setup() {
+void  setup() 
+{
   lcd.begin(16, 2);
   Serial.begin(9600);
   pinMode(2,OUTPUT);
-   pinMode(4,OUTPUT);
-    pinMode(6,OUTPUT);
+  pinMode(4,OUTPUT);
+  pinMode(6,OUTPUT);
   pinMode(A8,INPUT);
   lcd.print("TEMPERATURE:");
   
