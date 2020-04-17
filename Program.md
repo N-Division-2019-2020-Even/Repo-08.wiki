@@ -4,7 +4,9 @@ LiquidCrystal lcd(8, 9, 10, 11, 12, 13);
 
 
 int analogpin=A0;
+
 int ledpinr=2;
+
 int ledping=4;
 int ledpinb=6;
 int inputValue=0;
