@@ -403,193 +403,391 @@ void FillLEDsFromPaletteColors( uint8_t colorIndex)
   uint8_t brightness = 255;
   
   for( int i = 0; i < NUM_LEDS; i++) {
-    leds[i] = ColorFromPalette( currentPalette, colorIndex, brightness, currentBlending);
+    
+leds[i] = ColorFromPalette( currentPalette, colorIndex, brightness, currentBlending);
+
     colorIndex += 3;
   }
 }
 
 void set_multi(){
+
   static unsigned long last_interrupt_time = 0;
+
   unsigned long interrupt_time = millis();
+
   if (interrupt_time - last_interrupt_time > 200) 
+
   {
+
     if(multieffects){
+
+
       for (int i = 0; i < NUM_LEDS; i++) {
+
         leds[i] = bg;
+
       }
+
     }
+
     multieffects = !multieffects;
+
     Serial.println(multieffects);
+
   }
+
   last_interrupt_time = interrupt_time;
+
 }
+
+
 
 void set_rainbow(){
+
   rain = atoi(sCmd.next());
+
   EEPROM.write(14,rain);
+
   Serial.println("RAINBOW TIME SET");
+
 }
+
+
 
 void clockstatus(){
+
   Serial.println("Status: ");
+
   Serial.print("BG: ");
+
   Serial.print(bg.r);
+
   Serial.print(" ");
+
   Serial.print(bg.g);
+
   Serial.print(" ");
+
   Serial.println(bg.b);
+
   Serial.print("SEC: ");
+
   Serial.print(seconds.r);
+
   Serial.print(" ");
+
   Serial.print(seconds.g);
+
   Serial.print(" ");
+
   Serial.println(seconds.b);
+
   Serial.print("MINUTE: ");
+
   Serial.print(minutes.r);
+
   Serial.print(" ");
+
   Serial.print(minutes.g);
+
   Serial.print(" ");
+
   Serial.println(minutes.b);
+
   Serial.print("HOUR: ");
+
   Serial.print(hours.r);
+
   Serial.print(" ");
+
   Serial.print(hours.g);
+
   Serial.print(" ");
+
   Serial.println(hours.b);
+
   Serial.print("Ambient Light: ");
+
   Serial.println(analogRead(IRpin));
+
   Serial.print("Light set - High:");
+
   Serial.println(light_high,DEC);
+
   Serial.print("Light set - Low:");
+
   Serial.println(light_low,DEC);
+
   Serial.print("Date: ");
+
   DateTime now =  rtc.now(); // DateTime(2014,5,2,22,30,0); 
+
   Serial.print(now.day(), DEC);
+
   Serial.print('/');
+
   Serial.print(now.month(), DEC);
+
   Serial.print('/');
+
   Serial.println(now.year(), DEC);
+
   Serial.print("Time: ");
+
   Serial.print(now.hour(), DEC);
+
   Serial.print(':');
+
   Serial.print(now.minute(), DEC);
+
   Serial.print(':');
+
   Serial.print(now.second(), DEC);
+
   Serial.println();
+
   Serial.print("Distance: ");
+
   Serial.println(readIR(5),DEC);
+
 }
 
+
+
 void state(){
+
   ledState = 1;
+
 }
+
+
 
 const int colorWheelAngle = 255 / NUM_LEDS;
 
+
+
 void effects(){
+
   Serial.println("RAINBOW");
+
   for (int j=0; j<3; j++){
+
     for (int i = 0; i < 60; i++) { 
+
       FillLEDsFromPaletteColors(i);
+
       FastLED.show();
+
       delay(30);
+
     }
+
   }
+
   lastsec = 1;
+
 }
+
+
 
 void missedCall()
+
 {
+
     missed = 1;
+
 }
+
+
 
 void missedOff()
+
 {
+
     missed = 0;
+
 }
+
+
 
 void all_off(){
+
   for (int i = 0; i < NUM_LEDS; i++) {
+
     leds[i] = CRGB::Black;
+
   }
+
 }
+
+
 
 void set_hour(){
+
   hours.r = atoi(sCmd.next());
+
+
   hours.g = atoi(sCmd.next());
+
   hours.b = atoi(sCmd.next());
+
   EEPROM.write(6,hours.r);
+
   EEPROM.write(7,hours.g);
+
   EEPROM.write(8,hours.b);
+
   Serial.println("HOUR COLOUR SET");  
+
+
 }
+
+
 
 void set_minute(){
+
   minutes.r = atoi(sCmd.next());
+
   minutes.g = atoi(sCmd.next());
+
   minutes.b = atoi(sCmd.next());
+
   EEPROM.write(3,minutes.r);
+
   EEPROM.write(4,minutes.g);
+
   EEPROM.write(5,minutes.b); 
+
   Serial.println("MINUTE COLOUR SET");  
+
 }
+
+
 
 void set_second(){
+
   seconds.r = atoi(sCmd.next());
+
   seconds.g = atoi(sCmd.next());
+
   seconds.b = atoi(sCmd.next());
+
   EEPROM.write(0,seconds.r);
+
   EEPROM.write(1,seconds.g);
+
   EEPROM.write(2,seconds.b);
+
   Serial.println("SECOND COLOUR SET"); 
+
 }
+
+
 
 void set_bg(){
+
   bg.r = atoi(sCmd.next());
+
   bg.g = atoi(sCmd.next());
+
   bg.b = atoi(sCmd.next());
+
   EEPROM.write(9,bg.r);
+
   EEPROM.write(10,bg.g);
+
   EEPROM.write(11,bg.b);
+
   Serial.println("BG COLOUR SET");
+
   for (int i = 0; i < NUM_LEDS; i++) {
+
     leds[i] = bg;
+
   }  
+
+
 }
+
+
 
 void set_light(){
+
   light_low = atoi(sCmd.next());
+
   light_high = atoi(sCmd.next());
+
   EEPROM.write(12,light_low);
+
   EEPROM.write(13,light_high);
+
   Serial.println("LIGHT SET"); 
+
 }
 
+
+
+
 void set_time(){
+
   String set_date, set_time;
+
   set_date = (String)sCmd.next() + ' ' + (String)sCmd.next() + ' ' + (String)sCmd.next();
+
   set_time = (String)sCmd.next();
+
   rtc.adjust(DateTime(set_date.c_str(),set_time.c_str()));
+
+
 }
+
   
+
 int readIR(int times){
+
   int ambientIR;                              // variable to store the IR coming from the ambient
+
   int obstacleIR;                             // variable to store the IR coming from the object
+
   int value[10];                              // variable to store the IR values
+
   int distance;                               // variable that will tell if there is an obstacle or not
+
   for(int x=0;x<times;x++){     
-    digitalWrite(IRemitter,LOW);              // turning the IR LEDs off to read the IR coming from the ambient
+
+    digitalWrite(IRemitter,LOW);              // turning the IR LEDs off to read the IR coming from the 
+ambient
+
     delay(1);                                             // minimum delay necessary to read values
+
     ambientIR = analogRead(IRpin);            // storing IR coming from the ambient
-    digitalWrite(IRemitter,HIGH);             // turning the IR LEDs on to read the IR coming from the obstacle
+
+    digitalWrite(IRemitter,HIGH);             // turning the IR LEDs on to read the IR coming from the 
+obstacle
+
     delay(1);                                 // minimum delay necessary to read values
+
     obstacleIR = analogRead(IRpin);           // storing IR coming from the obstacle
-    value[x] = ambientIR-obstacleIR;          // calculating changes in IR values and storing it for future average
+
+    value[x] = ambientIR-obstacleIR;          // calculating changes in IR values and storing it for future 
+
+average
+
   }
+
  
+
   for(int x=0;x<times;x++){                   // calculating the average based on the "accuracy"
+
     distance+=value[x];
+
   }
+
   digitalWrite(IRemitter,LOW);                // turning the IR LEDs off
+
   return(distance/times);                     // return the final value
+
 }
+
+
